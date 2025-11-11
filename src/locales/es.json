@@ -1,0 +1,75 @@
+{
+  "header": {
+    "name": "Murilo Privitera",
+    "title": "Desarrollador Full Stack"
+  },
+  "about": {
+    "title": "Sobre Mí",
+    "paragraph1": "Desarrollador Full Stack apasionado por crear soluciones innovadoras que resuelven problemas reales. Con sólida experiencia en JavaScript, PHP y Python, transformo ideas en sistemas robustos y escalables.",
+    "paragraph2": "Además del desarrollo tradicional, tengo un fuerte interés en inteligencia artificial, automatización y mercados financieros, especialmente criptomonedas. Esta combinación de habilidades técnicas me permite crear desde plataformas SaaS empresariales hasta bots de trading automatizados.",
+    "paragraph3": "Creé el proyecto <1>NewTec Systems</1>, donde desarrollo soluciones personalizadas para el sector turístico. Creo que la tecnología debe simplificar procesos complejos y potenciar resultados.",
+    "paragraph4": "Mi enfoque combina conocimiento técnico profundo, visión de negocios y enfoque en entregar valor real a los usuarios finales."
+  },
+  "achievements": {
+    "title": "Principales Logros",
+    "items": {
+      "ai": {
+        "title": "Arquitectura Multi-IA Empresarial",
+        "description": "Liderazgo en la integración completa de múltiples inteligencias artificiales en el ecosistema Konecta, incluyendo parametrización avanzada, pruebas extensivas e incorporación estratégica en herramientas heredadas. El proyecto resultó en optimización de procesos críticos y ganancia significativa de productividad.",
+        "tags": ["IA", "Integración", "Arquitectura"]
+      },
+      "trading": {
+        "title": "Bot de Trading Automatizado",
+        "description": "Desarrollo de sistema propietario de trading algorítmico para operaciones en el mercado de criptomonedas. Implementación de estrategias cuantitativas, análisis técnico automatizado y gestión de riesgo en tiempo real, con enfoque en operaciones de alta frecuencia.",
+        "tags": ["Python", "APIs", "Algoritmos"]
+      },
+      "newtec": {
+        "title": "NewTec: SaaS para Turismo",
+        "description": "Creación completa de plataforma SaaS multi-tenant para gestión de agencias de turismo. El sistema abarca control de inventario, automatización de marketing vía WhatsApp/SMS, integración con pasarelas de pago, informes avanzados y módulo de análisis de datos. Arquitectura escalable construida con React, Node.js y MySQL.",
+        "tags": ["SaaS", "Full Stack", "React"]
+      }
+    }
+  },
+  "experience": {
+    "title": "Experiencia Profesional",
+    "jobs": {
+      "d4sign": {
+        "company": "D4sign",
+        "role": "Desarrollador Full Stack",
+        "period": "Junio de 2025 – Presente",
+        "tasks": [
+          "Desarrollo de sistemas internos utilizando PHP, Python, JavaScript y MySQL",
+          "Implementación de APIs RESTful, integraciones y automatizaciones",
+          "Creación de interfaces web responsivas con HTML5, CSS3 y JavaScript",
+          "Trabajo con Scrum/Kanban, Git y entornos colaborativos"
+        ]
+      },
+      "allink": {
+        "company": "Allink Neutral Provider",
+        "role": "Desarrollador Full Stack",
+        "period": "Marzo de 2025 – Junio de 2025",
+        "tasks": [
+          "Desarrollo de sistemas internos con PHP, Node.js y MySQL",
+          "Construcción de interfaces web modernas con React, HTML5 y CSS3",
+          "Integración con APIs RESTful y soporte para aplicaciones internas"
+        ]
+      },
+      "konecta": {
+        "company": "Konecta Brasil",
+        "role": "Desarrollador Full Stack",
+        "period": "Junio de 2021 – Marzo de 2025",
+        "tasks": [
+          "Desarrollo de soluciones con PHP (Laravel) y JavaScript",
+          "Integración con APIs y bases de datos relacionales",
+          "Participación en equipos ágiles enfocados en entregas continuas"
+        ]
+      }
+    }
+  },
+  "skills": {
+    "title": "Stack Tecnológico"
+  },
+  "footer": {
+    "text": "</Desarrollador Full Stack>"
+  }
+}

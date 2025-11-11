@@ -1,0 +1,75 @@
+{
+  "header": {
+    "name": "Murilo Privitera",
+    "title": "Full Stack Developer"
+  },
+  "about": {
+    "title": "About Me",
+    "paragraph1": "Full Stack Developer passionate about creating innovative solutions that solve real problems. With solid experience in JavaScript, PHP, and Python, I transform ideas into robust and scalable systems.",
+    "paragraph2": "Beyond traditional development, I have a strong interest in artificial intelligence, automation, and financial markets, especially cryptocurrencies. This combination of technical skills allows me to create everything from enterprise SaaS platforms to automated trading bots.",
+    "paragraph3": "I created the <1>NewTec Systems</1> project, where I develop customized solutions for the tourism sector. I believe technology should simplify complex processes and enhance results.",
+    "paragraph4": "My approach combines deep technical knowledge, business vision, and focus on delivering real value to end users."
+  },
+  "achievements": {
+    "title": "Main Achievements",
+    "items": {
+      "ai": {
+        "title": "Multi-AI Enterprise Architecture",
+        "description": "Leadership in the complete integration of multiple artificial intelligences into the Konecta ecosystem, including advanced parameterization, extensive testing, and strategic incorporation into legacy tools. Project resulted in critical process optimization and significant productivity gains.",
+        "tags": ["AI", "Integration", "Architecture"]
+      },
+      "trading": {
+        "title": "Automated Trading Bot",
+        "description": "Development of proprietary algorithmic trading system for cryptocurrency market operations. Implementation of quantitative strategies, automated technical analysis, and real-time risk management, focusing on high-frequency operations.",
+        "tags": ["Python", "APIs", "Algorithms"]
+      },
+      "newtec": {
+        "title": "NewTec: Tourism SaaS",
+        "description": "Complete creation of multi-tenant SaaS platform for travel agency management. System encompasses inventory control, WhatsApp/SMS marketing automation, payment gateway integration, advanced reports, and data analysis module. Scalable architecture built with React, Node.js, and MySQL.",
+        "tags": ["SaaS", "Full Stack", "React"]
+      }
+    }
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "jobs": {
+      "d4sign": {
+        "company": "D4sign",
+        "role": "Full Stack Developer",
+        "period": "June 2025 – Present",
+        "tasks": [
+          "Development of internal systems using PHP, Python, JavaScript, and MySQL",
+          "Implementation of RESTful APIs, integrations, and automations",
+          "Creation of responsive web interfaces with HTML5, CSS3, and JavaScript",
+          "Work with Scrum/Kanban, Git, and collaborative environments"
+        ]
+      },
+      "allink": {
+        "company": "Allink Neutral Provider",
+        "role": "Full Stack Developer",
+        "period": "March 2025 – June 2025",
+        "tasks": [
+          "Development of internal systems with PHP, Node.js, and MySQL",
+          "Building modern web interfaces with React, HTML5, and CSS3",
+          "Integration with RESTful APIs and support for internal applications"
+        ]
+      },
+      "konecta": {
+        "company": "Konecta Brasil",
+        "role": "Full Stack Developer",
+        "period": "June 2021 – March 2025",
+        "tasks": [
+          "Development of solutions with PHP (Laravel) and JavaScript",
+          "Integration with APIs and relational databases",
+          "Participation in agile squads focused on continuous deliveries"
+        ]
+      }
+    }
+  },
+  "skills": {
+    "title": "Tech Stack"
+  },
+  "footer": {
+    "text": "</Full Stack Developer>"
+  }
+}

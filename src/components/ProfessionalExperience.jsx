@@ -1,46 +1,12 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
+import { useTranslation, Trans } from "react-i18next";
+import LanguageSwitcher from "./LanguageSwitcher";
 import "../styles/ProfessionalExperience.css";
 
 const ProfessionalExperience = () => {
   const [activeJob, setActiveJob] = useState(0);
-
-  const experiences = [
-    {
-      company: "D4sign",
-      role: "Desenvolvedor Full Stack",
-      period: "Junho de 2025 – Atual",
-      tasks: [
-        "Desenvolvimento de sistemas internos utilizando PHP, Python, JavaScript e MySQL",
-        "Implementação de APIs RESTful, integrações e automações",
-        "Criação de interfaces web responsivas com HTML5, CSS3 e JavaScript",
-        "Atuação com Scrum/Kanban, Git e ambientes colaborativos",
-      ],
-      color: "#00d4ff",
-    },
-    {
-      company: "Allink Neutral Provider",
-      role: "Desenvolvedor Full Stack",
-      period: "Março de 2025 – Junho de 2025",
-      tasks: [
-        "Desenvolvimento de sistemas internos com PHP, Node.js e MySQL",
-        "Construção de interfaces web modernas com React, HTML5 e CSS3",
-        "Integração com APIs RESTful e suporte a aplicações internas",
-      ],
-      color: "#ff6b6b",
-    },
-    {
-      company: "Konecta Brasil",
-      role: "Desenvolvedor Full Stack",
-      period: "Junho de 2021 – Março de 2025",
-      tasks: [
-        "Desenvolvimento de soluções com PHP (puro) e JavaScript",
-        "Integração com APIs e bancos de dados relacionais",
-        "Participação em squads ágeis com foco em entregas contínuas",
-      ],
-      color: "#51cf66",
-    },
-  ];
+  const { t } = useTranslation();
 
   const skills = [
     "JavaScript",
@@ -64,6 +30,9 @@ const ProfessionalExperience = () => {
 
   return (
     <div className="portfolio-container">
+      {/* Language Switcher */}
+      <LanguageSwitcher />
+
       {/* Animated Background */}
       <div className="tech-background">
         {[...Array(20)].map((_, i) => (
@@ -108,7 +77,7 @@ const ProfessionalExperience = () => {
           animate={{ scale: 1 }}
           transition={{ delay: 0.3, type: "spring", stiffness: 200 }}
         >
-          Murilo Privitera
+          {t("header.name")}
         </motion.h1>
         <motion.div
           className="title-container"
@@ -117,7 +86,7 @@ const ProfessionalExperience = () => {
           transition={{ delay: 0.6 }}
         >
           <div className="typing-effect">
-            <span className="role-title">Desenvolvedor Full Stack</span>
+            <span className="role-title">{t("header.title")}</span>
             <span className="cursor">|</span>
           </div>
         </motion.div>
@@ -146,7 +115,7 @@ const ProfessionalExperience = () => {
             GitHub
           </motion.a>
           <motion.a
-            href="https://www.instagram.com/muriloprivtera/"
+            href="https://instagram.com/muriloprivitera"
             target="_blank"
             rel="noopener noreferrer"
             className="social-btn instagram-btn"
@@ -174,7 +143,7 @@ const ProfessionalExperience = () => {
           transition={{ duration: 0.6 }}
         >
           <span className="tech-bracket">{"<"}</span>
-          Sobre Mim
+          {t("about.title")}
           <span className="tech-bracket">{"/>"}</span>
         </motion.h2>
 
@@ -193,32 +162,15 @@ const ProfessionalExperience = () => {
             </div>
 
             <div className="about-text">
+              <p>{t("about.paragraph1")}</p>
+              <p>{t("about.paragraph2")}</p>
               <p>
-                Desenvolvedor Full Stack apaixonado por criar soluções
-                inovadoras que resolvem problemas reais. Com sólida experiência
-                em JavaScript, PHP e Python, transformo ideias em sistemas
-                robustos e escaláveis.
+                <Trans i18nKey="about.paragraph3">
+                  Criei o projeto <strong>NewTec Sistemas</strong>, onde
+                  desenvolvo soluções sob medida para o setor de turismo.
+                </Trans>
               </p>
-
-              <p>
-                Além do desenvolvimento tradicional, tenho forte interesse em
-                inteligência artificial, automação e mercado financeiro,
-                especialmente criptomoedas. Essa combinação de habilidades
-                técnicas me permite criar desde plataformas SaaS empresariais
-                até bots de trading automatizados.
-              </p>
-
-              <p>
-                Criei o projeto <strong>NewTec Sistemas</strong>, onde
-                desenvolvo soluções sob medida para o setor de turismo. Acredito
-                que tecnologia deve simplificar processos complexos e
-                potencializar resultados.
-              </p>
-
-              <p>
-                Minha abordagem combina conhecimento técnico profundo, visão de
-                negócios e foco em entregar valor real aos usuários finais.
-              </p>
+              <p>{t("about.paragraph4")}</p>
             </div>
 
             <div className="code-line">
@@ -238,91 +190,73 @@ const ProfessionalExperience = () => {
           transition={{ duration: 0.6 }}
         >
           <span className="tech-bracket">{"["}</span>
-          Principais Feitos
+          {t("achievements.title")}
           <span className="tech-bracket">{"]"}</span>
         </motion.h2>
 
         <div className="achievements-grid">
-          {[
-            {
-              icon: "🤖",
-              title: "Arquitetura Multi-IA Empresarial",
-              description:
-                "Liderança na integração completa de múltiplas inteligências artificiais no ecossistema Konecta, incluindo parametrização avançada, testes extensivos e incorporação estratégica em ferramentas legadas. Projeto resultou em otimização de processos críticos e ganho significativo de produtividade.",
-              tags: ["IA", "Integração", "Arquitetura"],
-              color: "#00d4ff",
-            },
-            {
-              icon: "📈",
-              title: "Bot de Trading Automatizado",
-              description:
-                "Desenvolvimento de sistema proprietário de trading algorítmico para operações no mercado de criptomoedas. Implementação de estratégias quantitativas, análise técnica automatizada e gestão de risco em tempo real, com foco em operações de alta frequência.",
-              tags: ["Python", "APIs", "Algoritmos"],
-              color: "#51cf66",
-            },
-            {
-              icon: "🚀",
-              title: "NewTec: SaaS para Turismo",
-              description:
-                "Criação completa de plataforma SaaS multi-tenant para gestão de agências de turismo. Sistema abrange controle de estoque, automação de marketing via WhatsApp/SMS, integração com gateways de pagamento, relatórios avançados e módulo de análise de dados. Arquitetura escalável construída com React, Node.js e MySQL.",
-              tags: ["SaaS", "Full Stack", "React"],
-              color: "#ff6b6b",
-            },
-          ].map((achievement, index) => (
-            <motion.div
-              key={index}
-              className="achievement-card"
-              initial={{ opacity: 0, y: 50, rotate: -5 }}
-              whileInView={{ opacity: 1, y: 0, rotate: 0 }}
-              viewport={{ once: true }}
-              transition={{
-                delay: index * 0.2,
-                type: "spring",
-                stiffness: 100,
-              }}
-              whileHover={{
-                y: -10,
-                boxShadow: `0 20px 60px ${achievement.color}40`,
-                transition: { duration: 0.3 },
-              }}
-              style={{ borderColor: achievement.color }}
-            >
+          {["ai", "trading", "newtec"].map((key, index) => {
+            const colors = ["#00d4ff", "#51cf66", "#ff6b6b"];
+            const icons = ["🤖", "📈", "🚀"];
+
+            return (
               <motion.div
-                className="achievement-icon"
-                whileHover={{ scale: 1.2, rotate: 360 }}
-                transition={{ duration: 0.5 }}
+                key={key}
+                className="achievement-card"
+                initial={{ opacity: 0, y: 50, rotate: -5 }}
+                whileInView={{ opacity: 1, y: 0, rotate: 0 }}
+                viewport={{ once: true }}
+                transition={{
+                  delay: index * 0.2,
+                  type: "spring",
+                  stiffness: 100,
+                }}
+                whileHover={{
+                  y: -10,
+                  boxShadow: `0 20px 60px ${colors[index]}40`,
+                  transition: { duration: 0.3 },
+                }}
+                style={{ borderColor: colors[index] }}
               >
-                {achievement.icon}
+                <motion.div
+                  className="achievement-icon"
+                  whileHover={{ scale: 1.2, rotate: 360 }}
+                  transition={{ duration: 0.5 }}
+                >
+                  {icons[index]}
+                </motion.div>
+
+                <h3
+                  className="achievement-title"
+                  style={{ color: colors[index] }}
+                >
+                  {t(`achievements.items.${key}.title`)}
+                </h3>
+
+                <p className="achievement-description">
+                  {t(`achievements.items.${key}.description`)}
+                </p>
+
+                <div className="achievement-tags">
+                  {t(`achievements.items.${key}.tags`, {
+                    returnObjects: true,
+                  }).map((tag, i) => (
+                    <motion.span
+                      key={i}
+                      className="achievement-tag"
+                      style={{
+                        borderColor: colors[index],
+                        color: colors[index],
+                      }}
+                      whileHover={{ scale: 1.1 }}
+                    >
+                      {tag}
+                    </motion.span>
+                  ))}
+                </div>
               </motion.div>
-
-              <h3
-                className="achievement-title"
-                style={{ color: achievement.color }}
-              >
-                {achievement.title}
-              </h3>
-
-              <p className="achievement-description">
-                {achievement.description}
-              </p>
-
-              <div className="achievement-tags">
-                {achievement.tags.map((tag, i) => (
-                  <motion.span
-                    key={i}
-                    className="achievement-tag"
-                    style={{
-                      borderColor: achievement.color,
-                      color: achievement.color,
-                    }}
-                    whileHover={{ scale: 1.1 }}
-                  >
-                    {tag}
-                  </motion.span>
-                ))}
-              </div>
-            </motion.div>
-          ))}
+            );
+          })}
         </div>
       </section>
 
@@ -336,65 +270,81 @@ const ProfessionalExperience = () => {
           transition={{ duration: 0.6 }}
         >
           <span className="tech-bracket">{"<"}</span>
-          Experiência Profissional
+          {t("experience.title")}
           <span className="tech-bracket">{"/>"}</span>
         </motion.h2>
 
         <div className="timeline-container">
-          {experiences.map((exp, index) => (
-            <motion.div
-              key={index}
-              className={`timeline-item ${activeJob === index ? "active" : ""}`}
-              initial={{ opacity: 0, x: index % 2 === 0 ? -100 : 100 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.2, duration: 0.6 }}
-              onClick={() => setActiveJob(index)}
-            >
-              <motion.div
-                className="timeline-dot"
-                style={{ backgroundColor: exp.color }}
-                whileHover={{ scale: 1.5 }}
-                animate={activeJob === index ? { scale: [1, 1.2, 1] } : {}}
-                transition={{ duration: 0.5 }}
-              />
+          {["d4sign", "allink", "konecta"].map((jobKey, index) => {
+            const colors = ["#00d4ff", "#ff6b6b", "#51cf66"];
 
+            return (
               <motion.div
-                className="timeline-content"
-                whileHover={{
-                  scale: 1.02,
-                  boxShadow: `0 10px 40px ${exp.color}40`,
-                }}
-                style={{
-                  borderColor: activeJob === index ? exp.color : "#333",
-                }}
+                key={jobKey}
+                className={`timeline-item ${
+                  activeJob === index ? "active" : ""
+                }`}
+                initial={{ opacity: 0, x: index % 2 === 0 ? -100 : 100 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.2, duration: 0.6 }}
+                onClick={() => setActiveJob(index)}
               >
-                <div className="job-header">
-                  <h3 className="company-name">{exp.company}</h3>
-                  <span className="period">{exp.period}</span>
-                </div>
-                <p className="job-role">{exp.role}</p>
+                <motion.div
+                  className="timeline-dot"
+                  style={{ backgroundColor: colors[index] }}
+                  whileHover={{ scale: 1.5 }}
+                  animate={activeJob === index ? { scale: [1, 1.2, 1] } : {}}
+                  transition={{ duration: 0.5 }}
+                />
 
-                <motion.ul
-                  className="tasks-list"
-                  initial={{ height: 0 }}
-                  animate={{ height: activeJob === index ? "auto" : 0 }}
-                  transition={{ duration: 0.3 }}
+                <motion.div
+                  className="timeline-content"
+                  whileHover={{
+                    scale: 1.02,
+                    boxShadow: `0 10px 40px ${colors[index]}40`,
+                  }}
+                  style={{
+                    borderColor: activeJob === index ? colors[index] : "#333",
+                  }}
                 >
-                  {exp.tasks.map((task, i) => (
-                    <motion.li
-                      key={i}
-                      initial={{ opacity: 0, x: -20 }}
-                      animate={activeJob === index ? { opacity: 1, x: 0 } : {}}
-                      transition={{ delay: i * 0.1 }}
-                    >
-                      <span className="task-bullet">›</span> {task}
-                    </motion.li>
-                  ))}
-                </motion.ul>
+                  <div className="job-header">
+                    <h3 className="company-name">
+                      {t(`experience.jobs.${jobKey}.company`)}
+                    </h3>
+                    <span className="period">
+                      {t(`experience.jobs.${jobKey}.period`)}
+                    </span>
+                  </div>
+                  <p className="job-role">
+                    {t(`experience.jobs.${jobKey}.role`)}
+                  </p>
+
+                  <motion.ul
+                    className="tasks-list"
+                    initial={{ height: 0 }}
+                    animate={{ height: activeJob === index ? "auto" : 0 }}
+                    transition={{ duration: 0.3 }}
+                  >
+                    {t(`experience.jobs.${jobKey}.tasks`, {
+                      returnObjects: true,
+                    }).map((task, i) => (
+                      <motion.li
+                        key={i}
+                        initial={{ opacity: 0, x: -20 }}
+                        animate={
+                          activeJob === index ? { opacity: 1, x: 0 } : {}
+                        }
+                        transition={{ delay: i * 0.1 }}
+                      >
+                        <span className="task-bullet">›</span> {task}
+                      </motion.li>
+                    ))}
+                  </motion.ul>
+                </motion.div>
               </motion.div>
-            </motion.div>
-          ))}
+            );
+          })}
         </div>
       </section>
 
@@ -407,7 +357,7 @@ const ProfessionalExperience = () => {
           viewport={{ once: true }}
         >
           <span className="tech-bracket">{"{"}</span>
-          Stack Tecnológico
+          {t("skills.title")}
           <span className="tech-bracket">{"}"}</span>
         </motion.h2>
 
@@ -443,7 +393,7 @@ const ProfessionalExperience = () => {
           animate={{ opacity: [0.5, 1, 0.5] }}
           transition={{ duration: 2, repeat: Infinity }}
         >
-          &lt;/Desenvolvedor Full Stack&gt;
+          {t("footer.text")}
         </motion.p>
       </motion.footer>
     </div>
