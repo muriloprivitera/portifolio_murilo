@@ -34,7 +34,7 @@ const ProfessionalExperience = () => {
       role: "Desenvolvedor Full Stack",
       period: "Junho de 2021 – Março de 2025",
       tasks: [
-        "Desenvolvimento de soluções com PHP (Laravel) e JavaScript",
+        "Desenvolvimento de soluções com PHP (puro) e JavaScript",
         "Integração com APIs e bancos de dados relacionais",
         "Participação em squads ágeis com foco em entregas contínuas",
       ],
@@ -209,10 +209,10 @@ const ProfessionalExperience = () => {
               </p>
 
               <p>
-                Empreendedor por natureza, fundei a{" "}
-                <strong>NewTec Sistemas</strong>, onde desenvolvo soluções sob
-                medida para o setor de turismo. Acredito que tecnologia deve
-                simplificar processos complexos e potencializar resultados.
+                Criei o projeto <strong>NewTec Sistemas</strong>, onde
+                desenvolvo soluções sob medida para o setor de turismo. Acredito
+                que tecnologia deve simplificar processos complexos e
+                potencializar resultados.
               </p>
 
               <p>
@@ -265,7 +265,7 @@ const ProfessionalExperience = () => {
               title: "NewTec: SaaS para Turismo",
               description:
                 "Criação completa de plataforma SaaS multi-tenant para gestão de agências de turismo. Sistema abrange controle de estoque, automação de marketing via WhatsApp/SMS, integração com gateways de pagamento, relatórios avançados e módulo de análise de dados. Arquitetura escalável construída com React, Node.js e MySQL.",
-              tags: ["SaaS", "Full Stack", "Empreendedorismo"],
+              tags: ["SaaS", "Full Stack", "React"],
               color: "#ff6b6b",
             },
           ].map((achievement, index) => (
